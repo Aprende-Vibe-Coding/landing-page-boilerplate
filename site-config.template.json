@@ -1,0 +1,62 @@
+{
+  "site": {
+    "name": "Your Site Name",
+    "title": "Your Site Title — Your Tagline",
+    "description": "Your site description here.",
+    "url": "https://yoursite.com",
+    "language": "en",
+    "locale": "en_US"
+  },
+  "author": {
+    "name": "Your Name",
+    "twitter": "@yourtwitter",
+    "linkedin": "https://www.linkedin.com/in/yourprofile/",
+    "avatar": "/your-avatar.png"
+  },
+  "seo": {
+    "keywords": [
+      "your",
+      "keywords",
+      "here"
+    ],
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1
+      }
+    }
+  },
+  "images": {
+    "favicon": "/favicon.ico",
+    "ogImage": "/og-image.png",
+    "ogImageWidth": 1200,
+    "ogImageHeight": 630
+  },
+  "analytics": {
+    "googleAnalytics": "G-XXXXXXXXXX"
+  },
+  "sitemap": {
+    "changefreq": "weekly",
+    "priority": 1,
+    "sitemapSize": 5000,
+    "exclude": [
+      "/api",
+      "/api/*",
+      "/api/server-sitemap",
+      "/admin",
+      "/admin/*"
+    ],
+    "disallow": [
+      "/api",
+      "/api/*",
+      "/*?*",
+      "/admin",
+      "/admin/*"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "site": {
+    "name": "Aprende Vibe Coding",
+    "title": "Aprende Vibe Coding — Curso Práctico para Construir Apps y Webs",
+    "description": "Curso práctico de vibe coding para que puedas aprender a construir apps y webs.",
+    "url": "https://aprendevibecoding.com",
+    "language": "es",
+    "locale": "es_ES"
+  },
+  "author": {
+    "name": "Jon Kraayen",
+    "twitter": "@kraayenjon",
+    "linkedin": "https://www.linkedin.com/in/jonathan-kraayenbrink/",
+    "avatar": "/kraayenjon.png"
+  },
+  "seo": {
+    "keywords": [
+      "vibe coding",
+      "curso de programación",
+      "desarrollo web",
+      "construir apps",
+      "desarrollo de aplicaciones",
+      "programación práctica"
+    ],
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1
+      }
+    }
+  },
+  "images": {
+    "favicon": "/favicon.ico",
+    "ogImage": "/aprende-vibecoding-og.png",
+    "ogImageWidth": 1200,
+    "ogImageHeight": 630
+  },
+  "analytics": {
+    "googleAnalytics": "G-JKF5W1P23Q"
+  },
+  "sitemap": {
+    "changefreq": "weekly",
+    "priority": 1,
+    "sitemapSize": 5000,
+    "exclude": [
+      "/api",
+      "/api/*",
+      "/api/server-sitemap",
+      "/overview",
+      "/overview/*",
+      "/guia-para-generar-imagenes-con-ia",
+      "/galeria-de-fotos",
+      "/contacto",
+      "/terms-and-conditions",
+      "/privacy-policy",
+      "/politica-reembolso"
+    ],
+    "disallow": [
+      "/api",
+      "/api/*",
+      "/*?*",
+      "/contacto",
+      "/terms-and-conditions",
+      "/privacy-policy",
+      "/politica-reembolso"
+    ]
+  }
+}

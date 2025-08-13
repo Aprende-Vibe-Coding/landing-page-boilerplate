@@ -1,0 +1,57 @@
+{
+  "hero": {
+    "title": "Aprende\nVibe Coding",
+    "description": "Acompáñame paso a paso mientras convierto ideas en apps, webs y automatizaciones con solo escribir prompts de IA.\n\nDe la idea al lanzamiento sin escribir una sola línea de código manualmente - aprenderás exactamente cómo diseño, genero y publico proyectos reales en tiempo récord.",
+    "ctaText": "Únete a la lista de espera",
+    "ctaLink": "#signup",
+    "featureText": "creando",
+    "featureHighlight": "aprenderas",
+    "imageSrc": "/aprende-vibe-coding.png",
+    "imageAlt": "Curso de Vibe Coding"
+  },
+  "about": {
+    "pretitle": "por que deberias confiar en mi",
+    "title": "mis apps las usan miles de personas",
+    "description": "¡Hola! 👋 Soy Jon. Llevo creando con IA miles de horas.\n\nLo admito: soy adicto a crear con IA. No hay nada como ver un proyecto cobrar vida en cuestión de horas gracias al vibe coding.\n\nQuiero enseñarte a crear apps y webs sin necesidad de saber programar.",
+    "highlightText": "vibe coding",
+    "profileImage": "/kraayenjon.png",
+    "profileImageAlt": "Jon Kraayenbrink",
+    "tooltipImage": "/vibe-coding-tweet.png",
+    "tooltipImageAlt": "Ejemplo de vibe coding",
+    "projectsText": "mis proyectos",
+    "projects": [
+      {
+        "name": "Aiselfi.es",
+        "url": "https://aiselfi.es",
+        "logo": "/aiselfies_logo.png"
+      },
+      {
+        "name": "Queia.es",
+        "url": "https://queia.es",
+        "logo": "/queiaes.png"
+      },
+      {
+        "name": "FotoPerfil.eu",
+        "url": "https://fotoPerfil.eu",
+        "logo": "/foto-de-perfil.png"
+      }
+    ]
+  },
+  "signup": {
+    "topRibbon": "Anotate aca 👇",
+    "bottomRibbon": "Entérate cuando este listo 🚀",
+    "nameLabel": "Name",
+    "namePlaceholder": "Name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "submitText": "Únete a la lista de espera",
+    "loadingText": "Guardando…",
+    "successMessage": "✅ ¡Listo! Te avisaré cuando esté listo.",
+    "errorMessages": {
+      "requiredFields": "Por favor escribe tu nombre y email.",
+      "invalidEmail": "Email inválido.",
+      "saveError": "No se pudo guardar.",
+      "unknownError": "Error desconocido"
+    }
+  }
+}
